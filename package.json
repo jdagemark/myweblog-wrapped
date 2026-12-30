@@ -1,0 +1,10 @@
+{
+  "name": "myweblog-wrapped",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "start": "node server/main.mjs",
+    "test": "node --test test/"
+  }
+}

@@ -1,0 +1,9 @@
+.git
+.env
+myweblog-token
+data
+node_modules
+infra
+deploy
+docs
+test

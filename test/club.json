@@ -1,0 +1,9 @@
+{
+  "club": "Ängsholms flygklubb",
+  "home": { "code": "ÄNGSHOLM", "name": "Ängsholm", "country": "SE", "lat": 59.0, "lon": 15.0, "aliases": ["ANGS", "ÄNGS"] },
+  "fields": {
+    "STORA ÄNGEN": { "name": "Stora Ängen", "country": "SE", "lat": 60.0, "lon": 16.0, "aliases": ["ÄNGEN"] }
+  },
+  "aliases": { "VISBY": "ESSV" },
+  "flightTypes": { "school": ["SKOLNING"], "intro": ["INTRODUKTION"] }
+}

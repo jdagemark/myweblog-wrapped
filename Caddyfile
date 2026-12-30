@@ -1,0 +1,14 @@
+# Caddy gets and renews the HTTPS certificate by itself.
+{$SITE_ADDRESS} {
+	encode
+	request_body {
+		max_size 20KB
+	}
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+		Referrer-Policy no-referrer
+		Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; frame-ancestors 'none'"
+	}
+	reverse_proxy app:3000
+}

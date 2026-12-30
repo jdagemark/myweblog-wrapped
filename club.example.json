@@ -1,0 +1,10 @@
+{
+  "club": "Exempel flygklubb",
+  "short": "EFK",
+  "home": { "code": "EXEMPELFÄLTET", "name": "Exempelfältet", "country": "SE", "lat": 59.0, "lon": 15.0, "aliases": ["EXEMPEL"] },
+  "aliases": { "VISBY": "ESSV" },
+  "flightTypes": { "school": ["SKOLNING"], "intro": ["INTRODUKTION"], "ignore": [] },
+  "flightTime": "airborne",
+  "landings": "number_of_flights",
+  "timeZone": "Europe/Stockholm"
+}
