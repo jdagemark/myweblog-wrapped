@@ -4,6 +4,8 @@ A year summary for a flying club's members, in the style of Spotify Wrapped. Eac
 
 Each club runs its own copy, with its own myWebLog token. Nothing is shared between clubs.
 
+<img src="docs/login.png" alt="The login page, shown as a boarding pass, with the example club's settings" width="300">
+
 - [Install](docs/install.md)
 - [Club settings](docs/club-settings.md): the club's name, home field, flight types and colours, and how to check them
 
