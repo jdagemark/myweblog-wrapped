@@ -24,7 +24,13 @@ It reads the flight log and suggests settings. Save them as `club.json`, correct
 
 ## 3. Start
 
-The app runs as user 1000 in its container, and must be able to read the token. If your own user is not number 1000 (`id -u` shows it), run `sudo chown 1000 myweblog-token` first.
+The app runs as user 1000 in its container, and must be able to read the token. Give the file to that user from inside a container, as this works with every kind of Docker installation:
+
+```
+docker run --rm -v "$PWD/myweblog-token:/t" node:26-slim chown 1000 /t
+```
+
+Afterwards you may not be able to read the file yourself, but the app and `scripts/check-club.sh` can. To change the token, delete the file, create it again and run the command again.
 
 ```
 echo "SITE_ADDRESS=wrapped.example.com" > .env
